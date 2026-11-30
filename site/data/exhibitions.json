@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-23T07:38:08+08:00",
+ "updated_at": "2026-11-30T08:11:47+08:00",
  "window": {
-  "from": "2026-11-23",
-  "to": "2027-03-23"
+  "from": "2026-11-30",
+  "to": "2027-03-30"
  },
  "sources": [
   {
@@ -17,7 +17,7 @@
    "name": "國立臺灣科學教育館",
    "url": "https://www.ntsec.gov.tw/",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "huashan",
@@ -32,7 +32,7 @@
    "name": "新北市美術館",
    "url": "https://ntcart.museum/",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "ntpc_museums",
@@ -46,7 +46,7 @@
    "name": "基隆美術館",
    "url": "https://kmoa.klcg.gov.tw/",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "nmmst",
@@ -68,28 +68,29 @@
    "name": "臺北市文化局 臺北文化快遞",
    "url": "https://cultureexpress.taipei/",
    "ok": true,
-   "count": 62
+   "count": 55
   },
   {
    "id": "ntpc_events",
    "name": "新北市政府 近期活動",
    "url": "https://data.ntpc.gov.tw/datasets/029e3fc2-1927-4534-8702-da7323be969b",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "ibon",
    "name": "ibon售票 展覽",
    "url": "https://ticket.ibon.com.tw/",
-   "ok": true,
-   "count": 21
+   "ok": false,
+   "count": 18,
+   "error": "POST https://ticket.ibon.com.tw/api/Result/GetResultData failed: HTTP Error 400: Bad Request"
   },
   {
    "id": "accupass",
    "name": "Accupass 活動通（快閃展）",
    "url": "https://www.accupass.com/",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "moc",
@@ -99,576 +100,8 @@
    "count": 50
   }
  ],
- "count": 171,
+ "count": 161,
  "exhibitions": [
-  {
-   "id": "491028056c",
-   "title": "「虛空之境」展覽-都市",
-   "venue": "國家攝影文化中心",
-   "address": "臺北市中正區忠孝西路一段70號",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.046709,
-   "lng": 121.514352,
-   "geo_precision": "venue",
-   "start": "2026-07-16",
-   "end": "2026-11-23",
-   "price": {
-    "text": "免費（非售票活動）",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=6973eb1626b32454e437c40e",
-   "ticket_url": null,
-   "image": null,
-   "organizer": "國家攝影文化中心",
-   "description": "關於現代性的理想，不論是在法國或臺灣，都正因受到氣候變遷的猛烈衝擊而逐漸崩解。過去 人類相信資源無限、發展永恆，可以馴服並主宰大自然，但這種想法如今已不再成立。我們站在這 個逐漸瓦解的現代世界邊緣，試圖尋找新的平衡。這正是攝影家們本次所講述的故事。 「虛空畫」（vanités）原本是一種哲學與道德的提醒，警示人們勿過…",
-   "keywords": [
-    "國家攝影文化中心",
-    "攝影文化中心"
-   ],
-   "topics": [],
-   "sources": [
-    "moc"
-   ]
-  },
-  {
-   "id": "be6d1e28ef",
-   "title": "【日本爆紅展覽首度來台】「恐怖心展．台北」",
-   "venue": "灰棚（近捷運中山站／雙連站）",
-   "address": "臺北市中山區中山北路二段59巷16號B1",
-   "city": "臺北市",
-   "district": "中山區",
-   "lat": 25.052889,
-   "lng": 121.519744,
-   "geo_precision": "venue",
-   "start": "2026-09-12",
-   "end": "2026-11-23",
-   "price": {
-    "text": "NT$350–675",
-    "free": false,
-    "min": 350,
-    "max": 675,
-    "tickets": []
-   },
-   "url": "https://ticket.ibon.com.tw/ActivityInfo/Details/39876",
-   "ticket_url": "https://tour.ibon.com.tw/event/6a717ec64b7e1746a8befc7e",
-   "image": "https://tour.ibon.com.tw/allticket-prod/media/2fdfd297-a332-4eca-92f2-c7db1f90b164.jpeg",
-   "organizer": "",
-   "description": "",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "ibon"
-   ]
-  },
-  {
-   "id": "0c098605c4",
-   "title": "【新北市立圖書館淡水分館】 115年11月展覽 :《悠遊自然-2026林顯宗師生聯展》",
-   "venue": "淡水分館藝文展覽室",
-   "address": "新北市淡水區文化路65號",
-   "city": "新北市",
-   "district": "淡水區",
-   "lat": 25.1813,
-   "lng": 121.4531,
-   "geo_precision": "district",
-   "start": "2026-11-04",
-   "end": "2026-11-24",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=bd99e9062df30ef637723d9b85ebd74d",
-   "ticket_url": null,
-   "image": "https://www.ntpc.gov.tw/uploaddowndoc?file=news/202609240929461.jpg&filedisplay=%E5%8D%97%E9%99%BD%E8%A1%97%E8%87%B3%E4%B8%AD%E8%88%88%E8%B7%AF%E4%BA%A4%E7%B6%AD%E6%94%B9%E9%81%93%E5%8B%95%E7%B7%9A.jpg&flag=pic",
-   "organizer": "新北市立圖書館",
-   "description": "11月展覽 :《悠遊自然-2026林顯宗師生聯展》 時間：11/04(三)-11/24(二)8:30-17:00地點：淡水分館藝文展覽室（淡水區文化路65號）電話：02-2622-4664轉221簡介：以自然為師，油畫大師林顯宗將淡水山海化為創作靈魂。本展集結師生50件精選作品，涵蓋人體速寫、淡水風光與各地寫生創作，…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "ntpc_events"
-   ]
-  },
-  {
-   "id": "31a797dcbb",
-   "title": "「新北市彩韻軒藝文學會十一週年筆逸彩韻書畫聯展」",
-   "venue": "新北市土城區公所金城藝廊",
-   "address": "新北市土城區金城路1段101號3樓",
-   "city": "新北市",
-   "district": "土城區",
-   "lat": 24.9722,
-   "lng": 121.4433,
-   "geo_precision": "district",
-   "start": "2026-10-22",
-   "end": "2026-11-25",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=2982774788475c4215448d227caeedc9",
-   "ticket_url": null,
-   "image": "https://www.ntpc.gov.tw/uploaddowndoc?file=news/202611040821210.jpg&filedisplay=115%E5%9C%9F%E5%9F%8E%E5%8D%80%E5%85%AC%E6%89%80%E7%9F%A5%E8%AD%98%E5%85%85%E9%9B%BB%E7%AB%99A4DM.jpg&flag=pic",
-   "organizer": "土城區公所",
-   "description": "覽期間：115年10月22日至11月25日開 幕 式：115年10月22日(四) 上午10時開放時間：週一至週五09：00-17：0010/26國定假日不開放參觀展覽地點：新北市土城區公所金城藝廊（新北市土城區金城路1段101號3樓）歡迎廣邀親朋好友踴躍蒞臨參觀新北市土城區公所 社會人文課 李小姐電話:2270-33…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "ntpc_events"
-   ]
-  },
-  {
-   "id": "dda10cd3fa",
-   "title": "《一河兩岸‧月之門系列》簡俊吉個展",
-   "venue": "中國科技大學藝文中心",
-   "address": "臺北市文山區",
-   "city": "臺北市",
-   "district": "文山區",
-   "lat": 24.99836,
-   "lng": 121.5552,
-   "geo_precision": "source",
-   "start": "2026-10-29",
-   "end": "2026-11-25",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://art.gm.cute.edu.tw/",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB012NbwD%2f8brTJKads%2bn0SZTr5GvT57sg79Qn6Wu8pq13d7XRrV02i0LH9n9Wykn%2bRBS27siKMaeNm0RGvEXZzBe0%3d",
-   "organizer": "中國科技大學藝文中心",
-   "description": "藝術家簡俊吉畢業於台藝大造形研究所，其個展「一河兩岸‧月之門系列」展現深耕近二十年的創作成果。作品呈現純粹山水與濃厚的東方意境，富含文學詩意，意在與倪雲林的繪畫風格接軌。畫面常見飛簷、冷月與古厝，構築出簡靜無言的宇宙意象；並大量採用東方「立軸」形式，將風景還原至初始狀態，轉化為「軸符號」，展現宇宙大地的深沉奧秘與蒼茫。",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "bd19e3960e",
-   "title": "【新北市立圖書館青少年圖書館】「讓藝術變成動詞」陳蕙汶、吳佩蓁AI藝術創作聯展",
-   "venue": "新北市青少年圖書館1樓展覽區及特展室",
-   "address": "新北市新店區安康路二段151號",
-   "city": "新北市",
-   "district": "新店區",
-   "lat": 24.959389,
-   "lng": 121.510958,
-   "geo_precision": "venue",
-   "start": "2026-10-05",
-   "end": "2026-11-27",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=3a2a25967c56021b3f6dd779c7b36741",
-   "ticket_url": null,
-   "image": "https://www.ntpc.gov.tw/uploaddowndoc?file=news/202609210808451.jpg&filedisplay=%E5%9C%961%E6%96%B0%E5%8C%97%E5%B8%82%E6%8A%BD%E6%B0%B4%E7%AB%999%E6%9C%88%E8%B5%B7%E9%99%B8%E7%BA%8C%E8%BE%A6%E7%90%86%E5%9C%B0%E9%9C%87%E9%98%B2%E7%81%BD%E6%BC%94%E7%BF%92%EF%BC%8C%E6%8F%90%E5%8D%87%E9%98%B2%E7%81%BD%E6%84%8F%E8%AD%98%E5%8F%8A%E6%87%89%E8%AE%8A%E8%83%BD%E5%8A%9B.jpg&flag=pic",
-   "organizer": "新北市立圖書館",
-   "description": "【新北市立圖書館青少年圖書館】「讓藝術變成動詞」陳蕙汶、吳佩蓁AI藝術創作聯展本展覽將分為AI平面作品區及互動創作區，讓民眾不只觀賞，還能親身體驗。「藝術，不只是作品，而是一場行動！」現代藝術不僅是靜態的作品展示，而是一種行為、一場過程。本次AI藝術創作聯展希望能打破傳統「看藝術」的框架，讓藝術成為可參與、可體驗、可…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "ntpc_events"
-   ]
-  },
-  {
-   "id": "27e35a4752",
-   "title": "流響共振 Grooving & Resonance——霍慧中 × 陳依純雙人展",
-   "venue": "曙畫廊",
-   "address": "臺北市士林區",
-   "city": "臺北市",
-   "district": "士林區",
-   "lat": 25.11265,
-   "lng": 121.5345,
-   "geo_precision": "source",
-   "start": "2026-10-17",
-   "end": "2026-11-28",
-   "price": {
-    "text": "本展覽免費入場，參觀者無須購票，開放時間內皆可自由參觀。",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://enlighten-gallery.com/grooving-resonance/",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB0133MeMg%2b5tsSjLR9sy2UBgu6F54jbd6dhl3NzHDNFssltBm6SwsPOL1s%2b6MqAOd%2foj%2b5iKASuLeMDPNsvUT3AVQ%3d",
-   "organizer": "曙畫廊",
-   "description": "曙畫廊呈獻《流響共振 Grooving & Resonance——霍慧中 × 陳依純雙人展》，由廖康樾策展。霍慧中將潛意識、精神性與記憶融入唐卡繪畫；陳依純則從影像、動畫與數位媒介回到手繪，將旅行、聲響、速度與身體感知轉譯為繪畫。展覽探索靜與動、古典與當代之間生成的新共鳴。",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "a03bb87c72",
-   "title": "宇宙年糕店｜2026 THEMED POP-UP STORES",
-   "venue": "微風南山B1",
-   "address": "臺北市信義區松智路17號B1",
-   "city": "臺北市",
-   "district": "信義區",
-   "lat": 25.034412,
-   "lng": 121.566293,
-   "geo_precision": "venue",
-   "start": "2026-11-07",
-   "end": "2026-11-28",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.accupass.com/event/2610270830208948007750",
-   "ticket_url": null,
-   "image": "https://static.accupass.com/eventbanner/2610270826558292595130_P520x260.jpg",
-   "organizer": "野獸國股份有限公司",
-   "description": "◎原汁原味場景： 搶先直擊韓國「宇宙年糕店」經典造景與打卡熱點 ◎互動遊戲體驗： 挑戰「20秒限時出餐」Game Zone ◎限定周邊開箱： 搶先看「台北限定福袋」、自製品與韓國同步周邊 ◎主題拍貼機： 印製宇宙年糕店限定相框實體相片",
-   "keywords": [
-    "微風南山"
-   ],
-   "topics": [
-    "mall"
-   ],
-   "sources": [
-    "accupass"
-   ]
-  },
-  {
-   "id": "154ed80d05",
-   "title": "微墨．行草：陳柏源繪畫個展",
-   "venue": "基隆美術館M01展覽室",
-   "address": "基隆市中正區信一路181號",
-   "city": "基隆市",
-   "district": "中正區",
-   "lat": 25.13299,
-   "lng": 121.744646,
-   "geo_precision": "venue",
-   "start": "2026-11-10",
-   "end": "2026-11-28",
-   "price": {
-    "text": "免費入場",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7484&s=18963",
-   "ticket_url": null,
-   "image": "https://klctb-ws.klcg.gov.tw/001/Upload/449/relpic/12489/18963/b4b72f84-9b71-44fa-bd16-5f1eec9fec78@710x470.png",
-   "organizer": "基隆美術館",
-   "description": "《微墨．行草》以「微墨」作為創作方法，延續藝術家陳柏源長期對當代水墨與書寫性的研究，透過小尺幅布料創作，重新思考水墨在當代生活中的觀看方式。展覽以東方傳統文化中的「路旁土」為精神意象，借其承載萬物、位處邊緣的文化象徵，將目光轉向那些容易被忽略的路旁風景與微小事物，如枯枝、碎石、野草、落葉與痕跡。作品融合繪畫與文字書寫…",
-   "keywords": [
-    "基隆市文化中心",
-    "基隆文化中心",
-    "基隆美術館"
-   ],
-   "topics": [],
-   "sources": [
-    "kmoa"
-   ]
-  },
-  {
-   "id": "cae2edb13a",
-   "title": "Oh!海郵-海洋生物郵票特展",
-   "venue": "郵政博物館6樓特展室",
-   "address": "臺北市中正區",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.031661,
-   "lng": 121.514872,
-   "geo_precision": "venue",
-   "start": "2026-06-17",
-   "end": "2026-11-29",
-   "price": {
-    "text": "NT$30、15",
-    "free": false,
-    "min": 30,
-    "max": 30,
-    "tickets": [
-     {
-      "name": "票價",
-      "amount": 30
-     }
-    ]
-   },
-   "url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&news_no=66633&news_cat=10101%201",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB01%2fOoVXJihqunLbNuGkNiD70hWYOM7vUdDLHWimnmOLaPchImdSUber1mXVGNMid7rximrXB5xFGM2%2bwLPflmbmY%3d",
-   "organizer": "中華郵政股份有限公司郵政博物館",
-   "description": "O-Ha-Yō! 這是來自海洋的問候。 在廣闊浩瀚的海洋中，孕育著豐富多樣的生命。邀請您循著方寸，展開一場兼具知性及趣味的海郵之旅吧! 愛護海洋、保育生態，一起郵向永續的海洋未來。",
-   "keywords": [
-    "郵政博物館"
-   ],
-   "topics": [],
-   "sources": [
-    "culture_express",
-    "moc"
-   ]
-  },
-  {
-   "id": "45ee42b900",
-   "title": "2026 李奉 —「境」",
-   "venue": "帝門藝術中心",
-   "address": "臺北市大安區",
-   "city": "臺北市",
-   "district": "大安區",
-   "lat": 25.03655,
-   "lng": 121.54538,
-   "geo_precision": "source",
-   "start": "2026-09-05",
-   "end": "2026-11-29",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.facebook.com/share/p/1CZrp1dFen/?mibextid=WC7FNe",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB01xD%2ba3FWoidP1ijN%2b2fAeN1r8ZHarZTfN8z88GpB%2bHWmaLi93QD0Fbc789Fjy3%2fVs36wVk68V21e5CSwz9BZRyE%3d",
-   "organizer": "帝門藝術事業有限公司",
-   "description": "「境」象徵精神上那至高無上的視野；也象徵藝術上那無境之境的自由—李奉 不刻意描繪具體景物，而是在抽象與想像之間，開啟屬於心靈的空間。 在創作裡推動拿起畫筆的，並非瞬間乍現的靈感，而是一種安靜而巨大的狀態。 不經意瞥見的景象，是湖面的倒影，又或是瞬間停留在記憶裡的感受，經過沉澱，成為畫布上的色彩與筆觸。 以近乎直覺的方…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "ecab8ba2d1",
-   "title": "《週日限定風景》攝影特展 Sundays Unseen — 移工國際攝影獎 ✕ 2026 秋天藝術節",
-   "venue": "國家戲劇院 2 號門",
-   "address": "臺北市中正區",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.03713,
-   "lng": 121.51934,
-   "geo_precision": "source",
-   "start": "2026-09-20",
-   "end": "2026-11-29",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://pr.ntch.art/Qi9R6r",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB013Qtaf76PcGLPx37L1eZLycZfCeFVsx1lYlkxup5LS03D5LrfSpOsQtjXU9boRLCC6cUiaaosb%2bCy1AqlFR3ofk%3d",
-   "organizer": "One-Forty、國家兩廳院",
-   "description": "對許多移工而言，有時每月僅有少數的休假日。許多移工選擇在珍貴的週日拿起相機或手機，捕捉肩負生活與家鄉重擔的「限定的空間」、透過信仰與相聚安撫孤獨的「限定的時光」，以及在異鄉重塑自我的「限定的自我」。本展由 One-Forty 與兩廳院秋天藝術節共同主辦，呼應跨國勞動議題，透過移工國際攝影獎得獎作品，以移工第一人稱視角…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "f995303efc",
-   "title": "《燦燦》曾霆羽個展",
-   "venue": "若木藝廊",
-   "address": "臺北市大安區",
-   "city": "臺北市",
-   "district": "大安區",
-   "lat": 25.03368,
-   "lng": 121.52349,
-   "geo_precision": "source",
-   "start": "2026-10-17",
-   "end": "2026-11-29",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.ruomugallery.com/",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB017TeUXUWtoPF9mQG3JA357JjyQxgtMAIikQer33jN%2fgLVJI9O%2fOYioMjYDbgBVAFQD%2bZmw0LZr8AX0LUR%2bQktyQ%3d",
-   "organizer": "若木藝廊",
-   "description": "經過多年在不同地域之間的移動，曾霆羽於2025年返回母校師大美術系任教。《燦燦》是他返校任教後的首次個展，承接多年創作的積累，也呈現生活場域與角色轉變後，逐漸展開的新視野。當日常有了新的節奏，再回望那些一路相伴的風景，熟悉之中，也生出了不同的感受。",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "51460d0022",
-   "title": "2026國際登山趨勢論壇暨山林生活沉浸式體驗展",
-   "venue": "國立臺灣科學教育館",
-   "address": "臺北市士林區士商路189號",
-   "city": "臺北市",
-   "district": "士林區",
-   "lat": 25.096127,
-   "lng": 121.516704,
-   "geo_precision": "venue",
-   "start": "2026-10-31",
-   "end": "2026-11-29",
-   "price": {
-    "text": "需另行購票，請見購票頁面",
-    "free": false,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.ntsec.gov.tw/article/list.aspx?a=25",
-   "ticket_url": "https://expo.twmountain.com/",
-   "image": "https://www.ntsec.gov.tw/images/ArticleListPic/6181_2.png",
-   "organizer": "國立臺灣科學教育館",
-   "description": "展覽日期：115年10月31日至115年11月29日",
-   "keywords": [
-    "國立臺灣科學教育館",
-    "科教館"
-   ],
-   "topics": [
-    "science"
-   ],
-   "sources": [
-    "ntsec"
-   ]
-  },
-  {
-   "id": "1dc33881e6",
-   "title": "【童里11月展覽】Dear Luna — 若凡 新書×插畫展",
-   "venue": "童里繪本洋行",
-   "address": "臺北市大安區",
-   "city": "臺北市",
-   "district": "大安區",
-   "lat": 25.02962,
-   "lng": 121.52262,
-   "geo_precision": "source",
-   "start": "2026-11-07",
-   "end": "2026-11-29",
-   "price": {
-    "text": "書店營業時間皆可自由參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://reurl.cc/k9A113",
-   "ticket_url": "https://reurl.cc/k9A113",
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB010YP73bO4cyahGtc86KWR8uQ3h8n3UfDzl1Qr3cIeQqgbbTjqSavb8%2bnp%2f1XDI%2bajuGA%2bBHR7zqT7rx0QOz3Y%2bc%3d",
-   "organizer": "童里繪本洋行",
-   "description": "很久很久以前，人們便開始抬頭觀看月亮，將想像與情感寄託於它，於是誕生了無數關於月亮的神話、詩詞與圖像創作。對於這顆夜夜可見的天體，我們既熟悉，卻又始終感到神秘。《Dear Luna》是一場新書與插畫展，也是若凡寫給月亮的一封信。",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "8a546be778",
-   "title": "《我們如何知道我們知道書法》馮以力個展",
-   "venue": "基隆美術館M0203展覽室",
-   "address": "基隆市中正區信一路181號",
-   "city": "基隆市",
-   "district": "中正區",
-   "lat": 25.13299,
-   "lng": 121.744646,
-   "geo_precision": "venue",
-   "start": "2026-11-13",
-   "end": "2026-11-29",
-   "price": {
-    "text": "免費入場",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7484&s=19126",
-   "ticket_url": null,
-   "image": "https://klctb-ws.klcg.gov.tw/001/Upload/449/relpic/12489/19126/cea6c962-6094-4659-8418-4c6e4a3735fd@710x470.jpg",
-   "organizer": "基隆美術館",
-   "description": "本展覽探討書法之技術及理論知識系統的構成條件，並借用藝術哲學裡的新具象主義(neo-representationalism)提出（尤其當代藝術中）藝術品探求所謂「關於性」(aboutness)之目的來切入書法以及試圖回應書法史。展覽分為三個順序的主題面向——臨古、造形、定義：它脫離傳統書史之縱向脈絡表述，甚至嘗試抽空…",
-   "keywords": [
-    "基隆市文化中心",
-    "基隆文化中心",
-    "基隆美術館"
-   ],
-   "topics": [],
-   "sources": [
-    "kmoa"
-   ]
-  },
-  {
-   "id": "ac1626922d",
-   "title": "走進海港山城-陳寶琳基隆攝影紀事展",
-   "venue": "路角蕨概念店",
-   "address": "基隆市中山區",
-   "city": "基隆市",
-   "district": "中山區",
-   "lat": 25.13268,
-   "lng": 121.73842,
-   "geo_precision": "source",
-   "start": "2026-11-14",
-   "end": "2026-11-29",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.facebook.com/taipingarthub",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB014CGE7IwVwG2IkaQeQGDoGZTz5f33%2f%2bBDTpvDXhgxycR%2fC%2bRW7LOm%2fu%2fY9KSe148n76c8Jc9mLcqnJwlo4fyU4Y%3d",
-   "organizer": "多卡思文化有限公司/太平山城藝棧",
-   "description": "走進海港山城——陳寶琳基隆攝影紀事展 1980s–2010s 為了把寶琳大哥將近50年來對基隆影像的持續紀錄分享出來，我們策劃了這檔展覽——「走進海港山城——陳寶琳基隆攝影紀事展 1980s–2010s」。 透過一張張照片，重新看見基隆的海港、山城與日常生活，也找回那些熟悉或逐漸消逝的城市記憶。 相信大家都能從寶琳大…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "9ec7ee35e3",
-   "title": "天空〜一期一会・愛之器〜張義明陶展",
-   "venue": "孟焦畫坊",
-   "address": "臺北市士林區",
-   "city": "臺北市",
-   "district": "士林區",
-   "lat": 25.09779,
-   "lng": 121.53218,
-   "geo_precision": "source",
-   "start": "2026-11-17",
-   "end": "2026-11-29",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.mengjiaogallery.com",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB01wqc8qJghpHcIUtugvK9M2VavK7ZyRRJcx1gcTsW%2fACgl%2bOX9OZXvORr1VWiHJ8FkE6uxzUfBrSoGzMIxe%2f3wvA%3d",
-   "organizer": "孟焦畫坊",
-   "description": "旅日知名台灣陶藝家張義明，復興美工畢業後深造於日本，並曾跟隨台灣國寶級陶藝、釉藥大師范振金教授學習。近年致力於釉藥色彩研究，是第一個連續兩年受邀在京都陶瓷器會館舉行個展的台灣藝術家。曾榮獲「京展 市長賞」等多項日本重量級大獎，日本、台灣、上海各地邀展不斷。他獨創「彩虹釉」技法，在1260度高溫中淬鍊出如朝暮光影般萬千…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
   {
    "id": "32386cfba5",
    "title": "小梅的奇幻冒險 : 尋回心意之書 Deer May",
@@ -1479,6 +912,40 @@
    ]
   },
   {
+   "id": "7b70b33ed6",
+   "title": "《來自臺灣頭的奇觀山水》柯驎晏個展",
+   "venue": "基隆美術館M01展覽室",
+   "address": "基隆市中正區信一路181號",
+   "city": "基隆市",
+   "district": "中正區",
+   "lat": 25.13299,
+   "lng": 121.744646,
+   "geo_precision": "venue",
+   "start": "2026-12-01",
+   "end": "2026-12-19",
+   "price": {
+    "text": "免費",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7484&s=19220",
+   "ticket_url": null,
+   "image": "https://klctb-ws.klcg.gov.tw/001/Upload/449/relpic/12489/19220/88e64cc3-3bf0-4168-953f-46bda300ed73@710x470.png",
+   "organizer": "基隆美術館",
+   "description": "《來自臺灣頭的奇觀山水》為藝術家柯驎晏近三年探索臺灣環境經驗的階段性成果，並回歸其創作起點——基隆展出。藝術家以北海岸的地理環境為創作基礎，將山海地貌轉化為水墨皴法與筆意，融合在地風光、海洋文化與日常生活經驗，重新構築當代山水的視覺語彙。作品從宏觀的土地敘事出發，延伸至對臺灣當代生活樣貌的細膩觀察，呈現自然環境與人文…",
+   "keywords": [
+    "基隆市文化中心",
+    "基隆文化中心",
+    "基隆美術館"
+   ],
+   "topics": [],
+   "sources": [
+    "kmoa"
+   ]
+  },
+  {
    "id": "9b9784a5b9",
    "title": "臺灣當代雕塑展《恆形—雕塑作為方法》",
    "venue": "朱銘美術館",
@@ -1553,6 +1020,36 @@
    "topics": [],
    "sources": [
     "tfam",
+    "culture_express"
+   ]
+  },
+  {
+   "id": "38f7db7ca0",
+   "title": "《六張犁時空探索》x《賴正瑋的毛線地景創作展》",
+   "venue": "親山時光-公共藝術社區工作站",
+   "address": "臺北市信義區",
+   "city": "臺北市",
+   "district": "信義區",
+   "lat": 25.02825,
+   "lng": 121.55738,
+   "geo_precision": "source",
+   "start": "2026-10-30",
+   "end": "2026-12-20",
+   "price": {
+    "text": "免費參觀",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://www.facebook.com/profile.php?id=61551526726119&locale=zh_TW",
+   "ticket_url": null,
+   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB0101RrJaeDaVEGWPK%2fJv2grymi4dD6%2b0M7oooWSJuZqgdeWxew5KlulEtI8qBy%2fUxsBzuIKisrKTH6BOPqSSUdDI%3d",
+   "organizer": "喜恩文化藝術",
+   "description": "「親山時光-六張犁x三興社宅公共藝術社區工作站」開幕展覽 雙展串聯: 1.景澤創意《六張犁時空探索》展覽，集結團隊半年來走訪社區、調查、走讀與訪談的成果，還有與藝術家共同創作的作品。-親山時光/臺北市信義區嘉興街151號 2.賴正瑋《毛線地景創作展》將植物、地景的色彩與紋理轉化為毛線畫及座椅椅墊。-六張犁社宅A棟大廳…",
+   "keywords": [],
+   "topics": [],
+   "sources": [
     "culture_express"
    ]
   },
@@ -1652,8 +1149,8 @@
    ]
   },
   {
-   "id": "297d9c52f6",
-   "title": "無形之源：道的流動與生成-楊逸雪個展",
+   "id": "747127d175",
+   "title": "有無之間：形的流動與生成-楊逸雪個展",
    "venue": "新北市立鶯歌陶瓷博物館",
    "address": "新北市鶯歌區文化路200號",
    "city": "新北市",
@@ -2099,9 +1596,42 @@
    },
    "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
    "ticket_url": null,
-   "image": "https://cloud.culture.tw/e_new_upload/task/97b68b43-4653-4595-b7a0-a816818be7c5/2ef8c657a8e70c6a958209da3065039053d8184489826ca1fbe9739e00afdc271a93d1877e399dabfe62b5c1a6fb25dd32795bd6b60fbdfbf6c32ffb4dc7894b/10d14d3487eca65dbda914c871a504edfc6bef15.jpg",
+   "image": "https://cloud.culture.tw/e_new_upload/task/97b68b43-4653-4595-b7a0-a816818be7c5/2ef8c657a8e70c6a958209da3065039053d8184489826ca1fbe9739e00afdc271a93d1877e399dabfe62b5c1a6fb25dd32795bd6b60fbdfbf6c32ffb4dc7894b/776d53e988289d5c1ba3533085d3522ca1216aea.jpg",
    "organizer": "",
-   "description": "透過藝教館典藏之名家作品，認識臺灣水墨藝術教育發展，並透過展示創作歷程、教學理念與典範人物黃光男教授之案例，呈現水墨藝術如何在教學現場中延續傳統精神、融合現代視野，啟發學生的藝術感知與文化素養。 Through renowned artists’ works in the collection of the Nati…",
+   "description": "本展以臺灣水墨藝術教育的傳承與發展為核心，透過近代名家作品與黃光男教授的藝術創作，呈現水墨藝術在教學、創作與生命實踐中的多元面貌。從師法自然、寄情筆墨，到以物寓志、得意忘象，探索藝術家如何將生活經驗與情感思想轉化為獨特的心象表現，展現水墨藝術兼具審美與修身的精神內涵。藉由藝術教育與創作實踐的相互映照，引領觀眾理解傳統…",
+   "keywords": [
+    "美學空間",
+    "國立臺灣藝術教育館"
+   ],
+   "topics": [],
+   "sources": [
+    "moc"
+   ]
+  },
+  {
+   "id": "45ac4794ad",
+   "title": "2026《社區共享．歡樂無限》繪畫得獎作品定點展覽",
+   "venue": "美學空間",
+   "address": "臺北市南海路四十七號",
+   "city": "臺北市",
+   "district": "中正區",
+   "lat": 25.031762,
+   "lng": 121.511751,
+   "geo_precision": "venue",
+   "start": "2026-12-12",
+   "end": "2026-12-27",
+   "price": {
+    "text": "免費（非售票活動）",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4614",
+   "ticket_url": null,
+   "image": "https://cloud.culture.tw/e_new_upload/task/97b68b43-4653-4595-b7a0-a816818be7c5/52a913f224abb840b9fcb0b3b19bcf2b60d8877bd375ec8c3f2908fa8df754eac023cfeb210bb3b2a53739d078f27c5b687676551056d91f647c40e571191e44/9891aedc2799e93126ccf5804ab9e2e39327a59f.jpg",
+   "organizer": "",
+   "description": "民眾與社區關懷據點共享社區資源，並積極融入社區活動，創造各項歡樂無限的景象。本會鼓勵銀髮長者及學生透過畫筆創意揮灑，將社區舉辦歡樂藝文活動，化作藝術作品。本會將美術專家評選出100件得獎作品作定點展覽。 Members of the public and community care centers share co…",
    "keywords": [
     "美學空間",
     "國立臺灣藝術教育館"
@@ -2142,6 +1672,39 @@
    ]
   },
   {
+   "id": "4791ed5b68",
+   "title": "人間有味是清歡",
+   "venue": "第3展覽廳",
+   "address": "臺北市南海路四十七號",
+   "city": "臺北市",
+   "district": "中正區",
+   "lat": 25.031762,
+   "lng": 121.511751,
+   "geo_precision": "venue",
+   "start": "2026-12-16",
+   "end": "2026-12-27",
+   "price": {
+    "text": "免費（非售票活動）",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4613",
+   "ticket_url": null,
+   "image": "https://cloud.culture.tw/e_new_upload/task/97b68b43-4653-4595-b7a0-a816818be7c5/57a5238d8aa5b8bbd4dd6d2ed0bd4e271ae69a61a174ffa43e03f57d583c917ee189284a03022eb7c7cf02d46e3bf9dc65b3ae88200945c307c9fc29599e5c55/2c0a1bc7679fb543ddaf86d71bec03c90cad9974.jpg",
+   "organizer": "",
+   "description": "人間有味是清歡。是創作者累積30多年畫筆生涯，堅持利用工作餘暇寄情藝術，展出有台灣鄉土溫情的兒童插畫、畫室裡的靜物寫生、旅途中的色彩光影，期望透過作品，邀您在繁華步調中放慢腳步，尋回生命最純粹的日常美好滋味。 “Finding Joy in Life’s Simple Pleasures” reflects the…",
+   "keywords": [
+    "美學空間",
+    "國立臺灣藝術教育館"
+   ],
+   "topics": [],
+   "sources": [
+    "moc"
+   ]
+  },
+  {
    "id": "0e27c53077",
    "title": "埋藏與浮現 | 張凱鈞",
    "venue": "谷公館 (台北市敦化南路一段21號4樓之2)",
@@ -2169,6 +1732,36 @@
    "topics": [],
    "sources": [
     "culture_express"
+   ]
+  },
+  {
+   "id": "0de55d9c50",
+   "title": "【新北市立圖書館青少年圖書館】「蒙養生活」水墨畫展",
+   "venue": "新北市青少年圖書館1樓展覽區及特展室",
+   "address": "新北市新店區安康路二段151號",
+   "city": "新北市",
+   "district": "新店區",
+   "lat": 24.959389,
+   "lng": 121.510958,
+   "geo_precision": "venue",
+   "start": "2026-12-01",
+   "end": "2026-12-30",
+   "price": {
+    "text": "未提供票價資訊",
+    "free": null,
+    "min": null,
+    "max": null,
+    "tickets": []
+   },
+   "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=a819f50f3bb5ee4b4ed3a269c4c495f1",
+   "ticket_url": null,
+   "image": "https://www.ntpc.gov.tw/uploaddowndoc?file=news/202611161008471.jpg&filedisplay=46736_0.jpg&flag=pic",
+   "organizer": "新北市立圖書館",
+   "description": "【新北市立圖書館青少年圖書館】「蒙養生活」水墨畫展我們是一群在崇光社區大學學習水墨畫的繪畫愛好者，經由繪畫觀察自然、提升生活品質，並增進人文素養。「美」可以洗滌心靈、陶冶性情，在不安定的世代，是一種安定人心的力量。我們期待更多人能因為本展覽，接觸到更多美的事物。●展覽時間：12/1(二)～12/30(三)開館時間，每…",
+   "keywords": [],
+   "topics": [],
+   "sources": [
+    "ntpc_events"
    ]
   },
   {
@@ -3653,6 +3246,36 @@
    ]
   },
   {
+   "id": "a75b0e1f8d",
+   "title": "【1839當代】 [ a priori ] 真月洋子 攝影展",
+   "venue": "1839當代藝廊",
+   "address": "臺北市大安區",
+   "city": "臺北市",
+   "district": "大安區",
+   "lat": 25.04041,
+   "lng": 121.55466,
+   "geo_precision": "source",
+   "start": "2026-11-28",
+   "end": "2026-12-31",
+   "price": {
+    "text": "免費參觀",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://www.1839cg.com/archives/8551",
+   "ticket_url": null,
+   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB01wAT%2bPc5CYpG%2bThmnmRGXXimEwn5fG08XLhWesU7JR1OrG385n%2fHdRN%2bV%2bPVmKuiIPKAQqJjWmAqP6t3XldyMLs%3d",
+   "organizer": "1839當代藝廊",
+   "description": "日本攝影家真月洋子以《a priori》凝視植物、時間與人的身體，探尋生命留下的可見痕跡，以及那些先於語言與意識、經由身體與肌膚被感知的存在。始於1998年的此系列，在中斷十四年後於2018年重新啟動，延續藝術家對身體感知與不可見之物的長期探索。",
+   "keywords": [],
+   "topics": [],
+   "sources": [
+    "culture_express"
+   ]
+  },
+  {
    "id": "19f25efd60",
    "title": "丹青磅礡見禪意~2026陳明貴書畫展",
    "venue": "孟焦畫坊",
@@ -3821,6 +3444,38 @@
    "topics": [],
    "sources": [
     "culture_express"
+   ]
+  },
+  {
+   "id": "4a00688331",
+   "title": "【新北市立圖書館總館】「小葵X阿金-波動日常--療育生活X聊癒咖啡」藝文展",
+   "venue": "新北市立圖書館總館1樓圓形櫃",
+   "address": "新北市板橋區貴興路139號",
+   "city": "新北市",
+   "district": "板橋區",
+   "lat": 25.001419,
+   "lng": 121.455239,
+   "geo_precision": "venue",
+   "start": "2026-11-01",
+   "end": "2027-01-06",
+   "price": {
+    "text": "未提供票價資訊",
+    "free": null,
+    "min": null,
+    "max": null,
+    "tickets": []
+   },
+   "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=59231895408a303028f06d632fe9d56d",
+   "ticket_url": null,
+   "image": null,
+   "organizer": "新北市立圖書館",
+   "description": "小葵X阿金-波動日常--療育生活X聊癒咖啡於1樓圓形展櫃區展出展覽介紹：每一個波動日常中，能量視野創造多元彩繪生活的樂趣！這七個圓柱展櫃，除了能呼應每週七天的日常持續與波動感。更讓藝術家回憶起陪伴多年的卡通七龍珠裡集滿七顆星球的許願與氣功光波，串起動感光波的威力，串連小葵與阿金的波動日常。展覽的規劃以中間圓柱為主視覺…",
+   "keywords": [
+    "新北市立圖書館總館"
+   ],
+   "topics": [],
+   "sources": [
+    "ntpc_events"
    ]
   },
   {
@@ -4802,6 +4457,39 @@
    ]
   },
   {
+   "id": "6a9c9ff6ec",
+   "title": "無主之歌──在廢墟與體系之間",
+   "venue": "新北市美術館 – 3A、3B、4A、4B展覽室",
+   "address": "新北市鶯歌區館前路300號",
+   "city": "新北市",
+   "district": "鶯歌區",
+   "lat": 24.952535,
+   "lng": 121.35749,
+   "geo_precision": "venue",
+   "start": "2026-12-19",
+   "end": "2027-03-21",
+   "price": {
+    "text": "免費參觀",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://ntcart.museum/exhibition_content.aspx?id=H2611002",
+   "ticket_url": null,
+   "image": "https://ntcart.museum/retrieve/exhibition/20261124114954.jpg",
+   "organizer": "新北市美術館",
+   "description": "「無主之歌──在廢墟與體系之間」展覽旨在透過藝術家的創作，審視後疫情時代捲土重來的民族主義、加劇的全球化與強勢資本主義。展覽從當代社會現實出發，結合美學、哲學與抽象思考視角，回應當代政治、社會、文化和經濟體系所衍生的諸多現象；並以冷戰作為歷史起點，探討理想的不可企及，以及現代性、遷徙、難民、衝突等多重議題。 哲學家許…",
+   "keywords": [
+    "新北市美術館",
+    "新北美術館"
+   ],
+   "topics": [],
+   "sources": [
+    "ntcam"
+   ]
+  },
+  {
    "id": "f854c2fe6f",
    "title": "排球少年!!動畫10週年紀念展IMMERSIVE EXHIBITION",
    "venue": "松山文創園區 多功能展演廳",
@@ -5043,8 +4731,7 @@
    ],
    "topics": [],
    "sources": [
-    "culture_express",
-    "ibon"
+    "culture_express"
    ]
   },
   {
@@ -5433,9 +5120,9 @@
    ]
   },
   {
-   "id": "db38233119",
+   "id": "855a95036e",
    "title": "「想．玩：好奇球之旅」特展",
-   "venue": "國立臺灣科學教育館 國立臺灣科學教育館7樓東側特展區（臺北市士林區士商路189 號） 開放時間： 平日 09:00 - 17:00 假日及寒暑假 09:00 - 18:00（每週一與除夕休館，寒暑假除外） 購票好康： 每張門票均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費參觀科教館3-6樓常設展區喔！ 售票資訊： 可於本館1樓售票處購票，或是至 https://ntsec.fonticket.com/search 進行線上購票。 常見問題FAQ Q1：展覽的展期有多久呢？ A： 自115年11月7日起至116年11月14日止，足足有超過1年的展出時間！只要避開非寒暑假的週一休館日及除夕，歡迎隨時來玩。 Q2：「三次票」是怎麼使用呢？ A： 不限對象，不限同一人使用，可以使用三次。你可以一個人來一玩再玩，鑽研各種玩法，也能號召親朋好友相揪同樂。 Q3：20人(含)以上的團體參觀需要預約嗎？ A： 免預約：團體可直接至本館一樓售票口現場購票，隨到隨玩。 精打細算小提醒：20人（含）以上可享195元團體票優惠；如果團員多為6歲以下或65歲以上，直接購買「愛心票」會更划算喔！ Q4：企業包場或團體大宗購票，有專屬的優惠方案嗎？ A： 如有需求，歡迎來信至 cherry@mail.ntsec.gov.tw 洽邱小姐詢問，我們將為您提供專屬的企業包場或大宗購票諮詢與服務。 Q5：展覽大概可以玩多久？需要預留多少時間呢？ A： 根據許多玩到忘我的觀眾回饋，2~4個小時絕對跑不掉！強烈建議把行程排鬆一點，預留充足的探索時間，才不會玩到一半捨不得走。 Q6：進場體驗有什麼攻略或注意事項嗎？ A： 為了讓大家玩得既盡興又有秩序，請閱讀以下行前攻略： 建議上午時段進場，人潮較少，體驗品質最好。 建議先到寄物區放好隨身大包小包，雙手空空才能大展身手。 為維持場內動線安全與順暢，手推車、行李箱禁止入場；嬰兒車請先停放於現場指定區域後再行驗票入場。 入場拿到的「好奇球」，請在上面畫上清晰好認的專屬圖案，在場內滾動時才容易相認。 現場的積木與各式材料使用完畢後，請主動歸位放回材料櫃，讓下一位玩家也能順利開玩。 請溫柔對待互動展品，並與身邊的夥伴依序輪流或合作共創，一起當個有風度的玩家。 Q7：我的好奇球不見了怎麼辦？ A： 每張門票附贈一顆專屬好奇球，遺失恕無法補發。如果好奇球是玩到一半卡在機關裡，請隨時向現場工作人員求救；若是滾到不見蹤影，也可以到服務台碰碰運氣，看看有沒有熱心觀眾幫忙撿到！ Q8：工作人員撿到走失的好奇球會怎麼處理呢？ A： 我們會在清場時把這些迷路的好奇球集中起來組成「愛心救援隊」！當現場有小朋友不小心弄丟自己的好奇球時，就能暫時出借給他完成體驗（離場前再繳回即可），讓這份溫暖循環下去，安慰每一顆傷心的小心靈。 Q9：好奇球聞起來香香的，這是什麼特別的味道呢？ A： 每顆好奇球都是由來自臺灣南投虎山人工林的「肖楠木」製作而成，散發著天然的木質清香。玩到展場尾端時，別忘了順道認識這群好奇球的身世，並探索更多厲害的臺灣國產材料！ Q10：為什麼我的好奇球有時候會卡住、或滾得不太順呢？ A： 因為每顆天然的好奇球都是獨一無二的！他們的重量、密度與重心都略有不同。在體驗機關時，有時一路順暢、有時卻會卡關，這都是完全正常的現象喔！下次卡住時，不妨仔細觀察看看，你手中的這顆好奇球，和其他顆有哪裡不一樣呢？",
+   "venue": "國立臺灣科學教育館 國立臺灣科學教育館7樓東側特展區（臺北市士林區士商路189 號） 開放時間： 平日 09:00 - 17:00 假日及寒暑假 09:00 - 18:00（每週一與除夕休館，寒暑假除外） 購票好康： 每張門票均附贈專屬「好奇球」一顆，憑本展門票或手章還可免費參觀科教館3-6樓常設展區喔！ 售票資訊： 可於本館1樓售票處購票，或是至 https://ntsec.fonticket.com/search 進行線上購票。 ★本特展不提供團體預約服務，以現場或線上購票為主 常見問題FAQ Q1：展覽的展期有多久呢？ A： 自115年11月7日起至116年11月14日止，足足有超過1年的展出時間！只要避開非寒暑假的週一休館日及除夕，歡迎隨時來玩。 Q2：「三次票」是怎麼使用呢？ A： 不限對象，不限同一人使用，可以使用三次。你可以一個人來一玩再玩，鑽研各種玩法，也能號召親朋好友相揪同樂。 Q3：20人(含)以上的團體參觀需要預約嗎？ A： 免預約：團體可直接至本館一樓售票口現場購票，隨到隨玩。 精打細算小提醒：20人（含）以上可享195元團體票優惠；如果團員多為6歲以下或65歲以上，直接購買「愛心票」會更划算喔！ Q4：企業包場或團體大宗購票，有專屬的優惠方案嗎？ A： 如有需求，歡迎來信至 cherry@mail.ntsec.gov.tw 洽邱小姐詢問，我們將為您提供專屬的企業包場或大宗購票諮詢與服務。 Q5：展覽大概可以玩多久？需要預留多少時間呢？ A： 根據許多玩到忘我的觀眾回饋，2~4個小時絕對跑不掉！強烈建議把行程排鬆一點，預留充足的探索時間，才不會玩到一半捨不得走。 Q6：進場體驗有什麼攻略或注意事項嗎？ A： 為了讓大家玩得既盡興又有秩序，請閱讀以下行前攻略： 建議上午時段進場，人潮較少，體驗品質最好。 建議先到寄物區放好隨身大包小包，雙手空空才能大展身手。 為維持場內動線安全與順暢，手推車、行李箱禁止入場；嬰兒車請先停放於現場指定區域後再行驗票入場。 入場拿到的「好奇球」，請在上面畫上清晰好認的專屬圖案，在場內滾動時才容易相認。 現場的積木與各式材料使用完畢後，請主動歸位放回材料櫃，讓下一位玩家也能順利開玩。 請溫柔對待互動展品，並與身邊的夥伴依序輪流或合作共創，一起當個有風度的玩家。 Q7：我的好奇球不見了怎麼辦？ A： 每張門票附贈一顆專屬好奇球，遺失恕無法補發。如果好奇球是玩到一半卡在機關裡，請隨時向現場工作人員求救；若是滾到不見蹤影，也可以到服務台碰碰運氣，看看有沒有熱心觀眾幫忙撿到！ Q8：工作人員撿到走失的好奇球會怎麼處理呢？ A： 我們會在清場時把這些迷路的好奇球集中起來組成「愛心救援隊」！當現場有小朋友不小心弄丟自己的好奇球時，就能暫時出借給他完成體驗（離場前再繳回即可），讓這份溫暖循環下去，安慰每一顆傷心的小心靈。 Q9：好奇球聞起來香香的，這是什麼特別的味道呢？ A： 每顆好奇球都是由來自臺灣南投縣國姓鄉國有人工林的肖楠製作而成，散發著天然的木質清香。玩到展場尾端時，別忘了順道認識這群好奇球的身世，並探索更多厲害的臺灣國產材料！ Q10：為什麼我的好奇球有時候會卡住、或滾得不太順呢？ A： 因為每顆天然的好奇球都是獨一無二的！他們的重量、密度與重心都略有不同。在體驗機關時，有時一路順暢、有時卻會卡關，這都是完全正常的現象喔！下次卡住時，不妨仔細觀察看看，你手中的這顆好奇球，和其他顆有哪裡不一樣呢？",
    "address": "臺北市士林區士商路189號",
    "city": "臺北市",
    "district": "士林區",
