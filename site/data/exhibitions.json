@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-07T08:13:24+08:00",
+ "updated_at": "2026-12-14T15:51:54+08:00",
  "window": {
-  "from": "2026-12-07",
-  "to": "2027-04-06"
+  "from": "2026-12-14",
+  "to": "2027-04-13"
  },
  "sources": [
   {
@@ -24,7 +24,7 @@
    "name": "華山1914文化創意產業園區",
    "url": "https://www.huashan1914.com/",
    "ok": false,
-   "count": 3,
+   "count": 2,
    "error": "GET https://www.huashan1914.com/__sitemap__/zh-TW-main.xml failed: HTTP Error 404: Server Error"
   },
   {
@@ -39,14 +39,14 @@
    "name": "新北市立博物館（鶯歌陶瓷、十三行、淡水古蹟）",
    "url": "https://www.museum.ntpc.gov.tw/",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "kmoa",
    "name": "基隆美術館",
    "url": "https://kmoa.klcg.gov.tw/",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "nmmst",
@@ -68,7 +68,7 @@
    "name": "臺北市文化局 臺北文化快遞",
    "url": "https://cultureexpress.taipei/",
    "ok": true,
-   "count": 58
+   "count": 57
   },
   {
    "id": "ntpc_events",
@@ -82,8 +82,8 @@
    "name": "ibon售票 展覽",
    "url": "https://ticket.ibon.com.tw/",
    "ok": false,
-   "count": 15,
-   "error": "POST https://ticket.ibon.com.tw/api/Result/GetResultData failed: HTTP Error 400: Bad Request"
+   "count": 14,
+   "error": "POST https://ticket.ibon.com.tw/api/Result/GetResultData failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "accupass",
@@ -97,303 +97,11 @@
    "name": "文化部文化資料開放服務網",
    "url": "https://cloud.culture.tw/",
    "ok": true,
-   "count": 55
+   "count": 54
   }
  ],
- "count": 165,
+ "count": 160,
  "exhibitions": [
-  {
-   "id": "b8811f446f",
-   "title": "蔽 • 隱現-洪郁喜｜陳廷彰聯展",
-   "venue": "穎川畫廊",
-   "address": "臺北市中正區",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.03868,
-   "lng": 121.52403,
-   "geo_precision": "source",
-   "start": "2026-11-07",
-   "end": "2026-12-09",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.facebook.com/InRiverGallery/",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB015uBMF%2fvtZ0jrZbysYPWkS0S6q7W6S5ubt6hR1DAAHP1uM0dJ7gqkSdlgvyBWFohVjlVjY3q56ESjL3mD3bfpsk%3d",
-   "organizer": "穎川畫廊",
-   "description": "洪郁喜與陳廷彰兩位藝術家，以退隱的身影、朦朧的視野、織物的孔隙、宣紙的滲透，構築出一場關於感知與存在的對話。郁喜以貓為符號，在大型支柱與垂掛麻布之間，探索躲藏與現身的邊界，讓光影與視線穿透遮蔽，在不安的年代裡為自身尋得一處安放之所。廷彰則以宣紙反覆翻面，讓墨痕在紙背浮現又隱去，於刻意留白的資訊缺失中，凝視主體與世界之…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "749f8a89b3",
-   "title": "115年度高級中等學校「飛越海洋、創藝臺灣」海洋美學夏令營作品巡迴展",
-   "venue": "美學空間",
-   "address": "臺北市南海路四十七號",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.031762,
-   "lng": 121.511751,
-   "geo_precision": "venue",
-   "start": "2026-11-26",
-   "end": "2026-12-09",
-   "price": {
-    "text": "免費（非售票活動）",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4608",
-   "ticket_url": null,
-   "image": "https://cloud.culture.tw/e_new_upload/task/97b68b43-4653-4595-b7a0-a816818be7c5/6bfff00406636f1f775050c4a604842a61fc31c3b86926959da5f1b2df1fc3b541fe4144f940f1ea18d9205095177e5a1b85a2aa27036ffdd2a5b804ce3f3f92/50d1002557995af0ee27ed6065276f48400aa955.jpg",
-   "organizer": "",
-   "description": "指導單位：教育部 展出作品融入海洋議題與美感教育，結合「海洋文化、海洋資源、海洋教育」主題，承接海洋與美學之永續意志，與外界建立關係，造就多樣性，依循「海洋」之跨域脈絡，引領孩子們面向海洋，發掘海洋與人文的交互關係。 The works on display integrate marine issues with…",
-   "keywords": [
-    "美學空間",
-    "國立臺灣藝術教育館"
-   ],
-   "topics": [],
-   "sources": [
-    "moc"
-   ]
-  },
-  {
-   "id": "3b6b7a44ac",
-   "title": "《閃爍的片刻》黃品玲個展",
-   "venue": "當代一畫廊",
-   "address": "臺北市松山區",
-   "city": "臺北市",
-   "district": "松山區",
-   "lat": 25.05667,
-   "lng": 121.54612,
-   "geo_precision": "source",
-   "start": "2026-10-30",
-   "end": "2026-12-12",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://sissyleelee1.wixsite.com/agallery/%E5%89%AF%E6%9C%AC-%E5%B1%95%E8%A6%BD%E8%A8%8A%E6%81%AF-1/%E5%89%AF%E6%9C%AC-2026-%E9%BB%91%E5%A4%A9%E9%B5%9D-%E8%A8%B1%E8%81%96%E6%B3%93%E5%80%8B%E5%B1%95-1",
-   "ticket_url": null,
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB017ToBXgx2qf%2fhzWGd8Rj4Qhqc5ATMkK1WuoIfVP67RU0syirINbN%2fb5qrUUgeDWYCQsVibVqerU8g8QXbvMoqLI%3d",
-   "organizer": "當代一畫廊",
-   "description": "文/黃品玲 所謂的「光」並非物理上的光線，則更接近於對於感受被觸發的瞬間的描述，就像是空氣中塵埃被光線照射而閃爍的樣子，那個瞬間彷彿時間變得緩慢而安靜。而這些塵埃可以理解成記憶的殘留、時間留下的微粒、消逝後仍存在的痕跡，而我想在這次展覽中描繪的，正是那些瑣碎的記憶片段被光線照亮、於一瞬間閃耀的片刻。",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "4b1e03b48f",
-   "title": "形象與意境：泥塑的藝術語言-臺灣陶瓷雕塑學會聯展",
-   "venue": "新北市立鶯歌陶瓷博物館",
-   "address": "新北市鶯歌區文化路200號",
-   "city": "新北市",
-   "district": "鶯歌區",
-   "lat": 24.949228,
-   "lng": 121.352095,
-   "geo_precision": "venue",
-   "start": "2026-11-13",
-   "end": "2026-12-13",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q218341727998294094",
-   "ticket_url": null,
-   "image": null,
-   "organizer": "新北市立鶯歌陶瓷博物館",
-   "description": "展覽日期：2026年11月13日至2026年12月13日",
-   "keywords": [
-    "新北市立鶯歌陶瓷博物館",
-    "鶯歌陶瓷博物館",
-    "陶博館"
-   ],
-   "topics": [],
-   "sources": [
-    "ntpc_museums"
-   ]
-  },
-  {
-   "id": "c27c510fec",
-   "title": "傳承─梓作坊師生斲琴展",
-   "venue": "第3展覽廳",
-   "address": "臺北市南海路四十七號",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.031762,
-   "lng": 121.511751,
-   "geo_precision": "venue",
-   "start": "2026-11-26",
-   "end": "2026-12-13",
-   "price": {
-    "text": "免費（非售票活動）",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4607",
-   "ticket_url": null,
-   "image": "https://cloud.culture.tw/e_new_upload/task/97b68b43-4653-4595-b7a0-a816818be7c5/3222afde6ea9b3c520447a5c55365cd32ff1105719c8270c47b301f4fd5f2d0c9374da732851adee9677bf535d169c128a1337f96db160d1cb40ea69eae96136/472d0216d61936abc84f95c85733b6fc5cea38bd.jpg",
-   "organizer": "",
-   "description": "梓作坊是由斲琴大師林立正及一群熱愛古琴藝術的成員組成，追求傳統與創新並進的極致工藝之美。林老師是臺灣重要斲琴家，2023年獲認定為臺北市傳統工藝「斲琴」保存者。本展覽為近年梓作坊斲琴工藝傳習及師生創作成果。 ZiZuoFang Guqin Craft Studio is composed of master guqi…",
-   "keywords": [
-    "美學空間",
-    "國立臺灣藝術教育館"
-   ],
-   "topics": [],
-   "sources": [
-    "moc"
-   ]
-  },
-  {
-   "id": "b0203c3ed0",
-   "title": "【童里12月展覽】Mökillä – 走進芬蘭的森林小木屋｜Emmi Jormalainen 插畫展 （12/6㊐分享會歡迎報名）",
-   "venue": "童里繪本洋行",
-   "address": "臺北市大安區",
-   "city": "臺北市",
-   "district": "大安區",
-   "lat": 25.02962,
-   "lng": 121.52262,
-   "geo_precision": "source",
-   "start": "2026-12-02",
-   "end": "2026-12-13",
-   "price": {
-    "text": "免費參觀",
-    "free": true,
-    "min": 0,
-    "max": 0,
-    "tickets": []
-   },
-   "url": "https://www.maisontempsreves.com/collections/emmi-jormalainen",
-   "ticket_url": "https://www.maisontempsreves.com/collections/emmi-jormalainen",
-   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB011kW6D8TfbwkgUr1HUin%2b66eLjINBNuI4Ka%2bqPh34YRs6mX86RaFhP9anGnxrT587yXMtPlLL%2bCE01pRRZGmE80%3d",
-   "organizer": "童里繪本洋行",
-   "description": "「 Mökillä 」芬蘭語意指：在小木屋生活。 簡單一個字，展現了芬蘭人們習以為常的生活方式：一年之中，芬蘭人們總會花費一些時間待在小木屋裡生活。通常小木屋會建在森林、湖泊、海邊，有的在山丘之上、島嶼之中。本展覽將展出 Emmi Jormalainen 為此主題繪製的水彩畫、鉛筆速寫，以及過去於國際得獎、廣受好評的…",
-   "keywords": [],
-   "topics": [],
-   "sources": [
-    "culture_express"
-   ]
-  },
-  {
-   "id": "a59b193baa",
-   "title": "家扶基金會家庭寄養安置服務45週年特展",
-   "venue": "華山1914文化創意產業園區 中7B館 維修工場",
-   "address": "臺北市中正區八德路一段1號",
-   "city": "臺北市",
-   "district": "中正區",
-   "lat": 25.044609,
-   "lng": 121.529183,
-   "geo_precision": "venue",
-   "start": "2026-12-05",
-   "end": "2026-12-13",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.huashan1914.com/exhibition/%E5%AE%B6%E6%89%B6%E5%9F%BA%E9%87%91%E6%9C%83%E5%AE%B6%E5%BA%AD%E5%AF%84%E9%A4%8A%E5%AE%89%E7%BD%AE%E6%9C%8D%E5%8B%9945%E9%80%B1%E5%B9%B4%E7%89%B9%E5%B1%95",
-   "ticket_url": null,
-   "image": "https://files.huashan1914.com/%E5%AE%B6%E6%89%B6_45_%E9%80%B1%E5%B9%B4%E5%AF%84%E9%A4%8A%E5%AE%89%E7%BD%AE%E6%9C%8D%E5%8B%99%E7%89%B9%E5%B1%95_%E6%8E%A8%E5%BB%A3%E6%96%87%E5%AE%A31920x1080.jpg",
-   "organizer": "財團法人台灣兒童暨家庭扶助基金會",
-   "description": "家扶寄養45週年特展《REST 家的休止符》 我們總以為「家」像是一首熟悉的旋律，自然地順著節拍演奏下去。直到某天，旋律在失序與變調中突然停下，有些孩子不得不暫時離開原本的家… 這些停頓讓人感到不知所措，卻忘了在樂譜上「休止符」也是樂章的一部分 休止符不是結束，而是在停頓裡，重新找回呼吸的節奏，等待下一段旋律的到來…",
-   "keywords": [
-    "華山1914文化創意產業園區",
-    "華山1914",
-    "華山文創園區",
-    "華山文化園區"
-   ],
-   "topics": [],
-   "sources": [
-    "huashan"
-   ]
-  },
-  {
-   "id": "859491f38e",
-   "title": "CWT-74台灣同人誌販售會．台北場．雙日票",
-   "venue": "國立臺灣大學綜合體育館1F＆3F＆4F",
-   "address": "台北市大安區羅斯福路四段1號",
-   "city": "臺北市",
-   "district": "大安區",
-   "lat": 25.016817,
-   "lng": 121.538457,
-   "geo_precision": "venue",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "price": {
-    "text": "NT$380",
-    "free": false,
-    "min": 380,
-    "max": 380,
-    "tickets": []
-   },
-   "url": "https://ticket.ibon.com.tw/ActivityInfo/Details/40082",
-   "ticket_url": "https://tour.ibon.com.tw/event/6af51a0994b90c126da12de9",
-   "image": "https://tour.ibon.com.tw/allticket-prod/media/f8a0aef1-2cb0-4553-b709-27ac990adc31.jpg",
-   "organizer": "",
-   "description": "",
-   "keywords": [
-    "國立臺灣大學",
-    "臺灣大學"
-   ],
-   "topics": [],
-   "sources": [
-    "ibon"
-   ]
-  },
-  {
-   "id": "2af9b4c4df",
-   "title": "府中大戲院．戲劇快閃",
-   "venue": "府中15",
-   "address": "新北市府中路15號",
-   "city": "新北市",
-   "district": "板橋區",
-   "lat": 25.009427,
-   "lng": 121.45952,
-   "geo_precision": "venue",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.accupass.com/event/2611170729581420838642",
-   "ticket_url": null,
-   "image": "https://static.accupass.com/eventbanner/2611170906531731831838_P520x260.jpg",
-   "organizer": "府中15",
-   "description": "這一天，「府中大戲院」將在展場隆重開演！戲劇角色會突然現身快閃，用10分鐘把老戲院的記憶搬到你眼前。邀請你跟著慾望劇團的演員走進戲裡，重回熱鬧滾滾的老時光，搶先感受電影院的日常魔法。",
-   "keywords": [
-    "府中15"
-   ],
-   "topics": [
-    "mall"
-   ],
-   "sources": [
-    "accupass"
-   ]
-  },
   {
    "id": "e55f52bf3c",
    "title": "【特展】 「請戲-布袋戲一條街」特展",
@@ -819,6 +527,38 @@
    "topics": [],
    "sources": [
     "ntpc_events"
+   ]
+  },
+  {
+   "id": "90448f4d6f",
+   "title": "NXXde 精緻無酒精— 中山聖誕快閃",
+   "venue": "原 伊良可樂中山店",
+   "address": "臺北市中山區中山北路二段44巷21-4號",
+   "city": "臺北市",
+   "district": "中山區",
+   "lat": 25.0685,
+   "lng": 121.5333,
+   "geo_precision": "district",
+   "start": "2026-12-05",
+   "end": "2026-12-20",
+   "price": {
+    "text": "未提供票價資訊",
+    "free": null,
+    "min": null,
+    "max": null,
+    "tickets": []
+   },
+   "url": "https://www.accupass.com/event/2612080654462076470396",
+   "ticket_url": null,
+   "image": "https://static.accupass.com/eventbanner/2612080719371382592244_P520x260.jpg",
+   "organizer": "NXXde nonalcoholics",
+   "description": "在地精緻無酒精 NXXde Nonalcoholics 即將在中山伊良可樂舊址快閃！ 在 12/5~20 於中山站伊良可樂舊址，⾸度帶來完整的快閃店，讓年末歡慶的氣氛延續到杯中。 除了無酒精酒花⾹檳飲，還有限定特調、週末冠軍調酒師客座、聖誕禮盒… 等，讓更多⼈感受到 NXXde 「超越酒精」的風味魅⼒！",
+   "keywords": [],
+   "topics": [
+    "mall"
+   ],
+   "sources": [
+    "accupass"
    ]
   },
   {
@@ -2504,42 +2244,6 @@
    ]
   },
   {
-   "id": "53ca1842d9",
-   "title": "《SEA YOU》海洋的見證與再造特展",
-   "venue": "國立海洋科技博物館",
-   "address": "基隆市中正區北寧路367號",
-   "city": "基隆市",
-   "district": "中正區",
-   "lat": 25.142518,
-   "lng": 121.800231,
-   "geo_precision": "venue",
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "price": {
-    "text": "未提供票價資訊",
-    "free": null,
-    "min": null,
-    "max": null,
-    "tickets": []
-   },
-   "url": "https://www.nmmst.gov.tw/chhtml/newsdetail/221/10795/0",
-   "ticket_url": null,
-   "image": "https://www.nmmst.gov.tw/other/Swd-20260714095441.jpg",
-   "organizer": "國立海洋科技博物館",
-   "description": "",
-   "keywords": [
-    "國立海洋科技博物館",
-    "海科館",
-    "海洋科技博物館"
-   ],
-   "topics": [
-    "science"
-   ],
-   "sources": [
-    "nmmst"
-   ]
-  },
-  {
    "id": "eabe42aa5e",
    "title": "樹林地政邀請粉蠟油畫藝術家周瓊如老師舉辦 《畫語心光—粉蠟油畫的陪伴與流動》師生聯展",
    "venue": "新北市樹林地政事務所",
@@ -3333,6 +3037,40 @@
    ]
   },
   {
+   "id": "5308e79582",
+   "title": "「藝遊雞籠」-臺灣藝術大學美術書畫系友學會聯展",
+   "venue": "基隆美術館301展覽室",
+   "address": "基隆市中正區信一路181號",
+   "city": "基隆市",
+   "district": "中正區",
+   "lat": 25.13299,
+   "lng": 121.744646,
+   "geo_precision": "venue",
+   "start": "2026-12-29",
+   "end": "2027-01-10",
+   "price": {
+    "text": "免費",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://kmoa.klcg.gov.tw/News_Photo_Content.aspx?n=7484&s=19256",
+   "ticket_url": null,
+   "image": "https://klctb-ws.klcg.gov.tw/001/Upload/449/relpic/12489/19256/54a23c70-6407-42ce-99b7-0ded0d65bdf3@710x470.png",
+   "organizer": "基隆美術館",
+   "description": "「藝遊雞籠」-臺灣藝術大學美術書畫系友學會聯展，創作者都是臺藝大畢業之博士、碩士、學士。會員現任於各大專院校教授、老師（如黃光男校長），各地方社團老師和書畫協會理事長，更有許多專業畫家。創作內容涵蓋東方水墨書法，西方油畫、水彩和近現代膠彩、壓克力、金箔⋯等新媒材、新技法的創作表現。此次展覽是希望藉由藝術分享和基隆的好…",
+   "keywords": [
+    "基隆市文化中心",
+    "基隆文化中心",
+    "基隆美術館"
+   ],
+   "topics": [],
+   "sources": [
+    "kmoa"
+   ]
+  },
+  {
    "id": "d4a21b2219",
    "title": "2026-2027 蒔食陶器 何榮值師生聯展",
    "venue": "靜心苑二館",
@@ -3743,7 +3481,8 @@
    "keywords": [],
    "topics": [],
    "sources": [
-    "culture_express"
+    "culture_express",
+    "moc"
    ]
   },
   {
@@ -3770,6 +3509,36 @@
    "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB010LtE7N5IOqFMYEB6MEYBUJY3cyjPclchThZP0oFgo0f4nlytmtzY19VELHl3ZEHuVqcGt4kTd7n3sAtGrIbHXs%3d",
    "organizer": "小公園工作室",
    "description": "在四季流轉、果實漸熟的氣味裡， 尋找一點陽光，和枝頭那一點甜。 對我來說，版畫是種時間的藝術，我喜歡雕刻刀在雕版上開疆拓土，時而大刀闊斧、時而精雕細琢，專注其中便是療癒的當下；而停下來時，彷彿能在雕版上的完成面積量化時間走過的痕跡。這次我藉由橡皮版版畫創作12個月份的水果，將懸掛枝頭或從土地長出的纍纍果實，定格那豐美…",
+   "keywords": [],
+   "topics": [],
+   "sources": [
+    "culture_express"
+   ]
+  },
+  {
+   "id": "b04d174a1a",
+   "title": "《蕭勤典藏展III》",
+   "venue": "帝門藝術中心",
+   "address": "臺北市大安區",
+   "city": "臺北市",
+   "district": "大安區",
+   "lat": 25.03655,
+   "lng": 121.54538,
+   "geo_precision": "source",
+   "start": "2026-12-08",
+   "end": "2027-02-03",
+   "price": {
+    "text": "免費參觀",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://www.facebook.com/Dimensionsart",
+   "ticket_url": null,
+   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB019sJTz75Lm664Ybc4V6Hj1I0n3JGZH4iIkkfnrBod8kng7AtcfMNd8eGuHx5mgqceGrje0mrwy8qeyoxMI886UI%3d",
+   "organizer": "帝門藝術事業有限公司",
+   "description": "蕭勤以東方精神為根、以抽象語彙為形， 在世界藝術史中留下獨特且堅定的印記。 睽違許久的蕭勤典藏展再度回歸！ 將再度聚焦於藝術家蕭勤橫跨東西方文化的創作歷程。 邀請您再次與蕭勤的能量共振。",
    "keywords": [],
    "topics": [],
    "sources": [
@@ -3954,6 +3723,36 @@
    "topics": [],
    "sources": [
     "tfam",
+    "culture_express"
+   ]
+  },
+  {
+   "id": "ed478ccf3b",
+   "title": "和田朋子 Tomoko Wada 1st solo exhibition in Taiwan “ T r e a s u r e s ”",
+   "venue": "雄獅星空Linklion",
+   "address": "臺北市中山區",
+   "city": "臺北市",
+   "district": "中山區",
+   "lat": 25.05272,
+   "lng": 121.52125,
+   "geo_precision": "source",
+   "start": "2026-12-19",
+   "end": "2027-02-14",
+   "price": {
+    "text": "免費參觀",
+    "free": true,
+    "min": 0,
+    "max": 0,
+    "tickets": []
+   },
+   "url": "https://www.instagram.com/linklionart/",
+   "ticket_url": null,
+   "image": "https://cultureexpress.taipei/UploadPlugin?file=%2fw6lriPeTD4Ry1335WB012FLLPRR7OWwLRxdpw77eaukAjKfCyJsH1spVhTyVOh3Q7KjNvsP2oAL1QdAZw%2b%2fjtCEDA4SpF3VwoJ0gWra%2bmM%3d",
+   "organizer": "雄獅星空人文有限公司",
+   "description": "和田朋子以玻璃為主要創作媒材，結合隨手可得的金屬網、石頭、木片等各種素材進行創作。本次展出的作品藝術家連結童年收集各種物件，一遍遍排列、珍藏把玩的的經驗，她將各式物件配置於玻璃圍成的空間內，構築出獨自的世界。創作著重於探討空間的內與外，以及物件彼此之間的距離與關係。",
+   "keywords": [],
+   "topics": [],
+   "sources": [
     "culture_express"
    ]
   },
@@ -4328,7 +4127,7 @@
    },
    "url": "https://ntcart.museum/exhibition_content.aspx?id=H2611002",
    "ticket_url": null,
-   "image": "https://ntcart.museum/retrieve/exhibition/20261124114954.jpg",
+   "image": "https://ntcart.museum/retrieve/exhibition/20261208154955.jpg",
    "organizer": "新北市美術館",
    "description": "「無主之歌──在廢墟與體系之間」展覽旨在透過藝術家的創作，審視後疫情時代捲土重來的民族主義、加劇的全球化與強勢資本主義。展覽從當代社會現實出發，結合美學、哲學與抽象思考視角，回應當代政治、社會、文化和經濟體系所衍生的諸多現象；並以冷戰作為歷史起點，探討理想的不可企及，以及現代性、遷徙、難民、衝突等多重議題。 哲學家許…",
    "keywords": [
@@ -5097,6 +4896,42 @@
    "topics": [],
    "sources": [
     "culture_express"
+   ]
+  },
+  {
+   "id": "53ca1842d9",
+   "title": "《SEA YOU》海洋的見證與再造特展",
+   "venue": "國立海洋科技博物館",
+   "address": "基隆市中正區北寧路367號",
+   "city": "基隆市",
+   "district": "中正區",
+   "lat": 25.142518,
+   "lng": 121.800231,
+   "geo_precision": "venue",
+   "start": "2026-07-01",
+   "end": "2027-06-30",
+   "price": {
+    "text": "未提供票價資訊",
+    "free": null,
+    "min": null,
+    "max": null,
+    "tickets": []
+   },
+   "url": "https://www.nmmst.gov.tw/chhtml/newsdetail/221/10795/0",
+   "ticket_url": null,
+   "image": "https://www.nmmst.gov.tw/other/Swd-20260714095441.jpg",
+   "organizer": "國立海洋科技博物館",
+   "description": "",
+   "keywords": [
+    "國立海洋科技博物館",
+    "海科館",
+    "海洋科技博物館"
+   ],
+   "topics": [
+    "science"
+   ],
+   "sources": [
+    "nmmst"
    ]
   },
   {
